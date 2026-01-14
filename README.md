@@ -1,16 +1,14 @@
-# faith_connect
+# FaithConnect - Leader Portal
 
-A new Flutter project.
+A real-time spiritual impact management platform built with Flutter and Firebase.
 
-## Getting Started
+## 🚀 Features
+* **Real-time Chat**: Direct communication between Leaders and Worshipers using Firestore WriteBatches for reliability.
+* **Leader Dashboard**: Live analytics for articles, reels, and follower engagement.
+* **Activity Alerts**: Instant notifications for new messages.
+* **Modern UI**: Clean, card-based interface using Flutter 3.27+ design standards.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+* **Frontend**: Flutter (Dart)
+* **Backend**: Firebase (Auth, Firestore)
+* **Architecture**: Stream-based real-time updates.
